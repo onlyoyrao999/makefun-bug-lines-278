@@ -29,6 +29,8 @@ def validate(text, limit=LIMIT):
     assert "Friday at 5:58pm" in text, "timing must sting"
     # The shameless demand that lands the punchline.
     assert text.endswith("please fix ASAP"), "must demand an urgent fix"
+    # One breath: no sentence break before the confession completes.
+    assert text.count(".") == 0, "subject line must stay one breath"
     return text
 
 
